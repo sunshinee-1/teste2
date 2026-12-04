@@ -2,7 +2,14 @@
 
 display: flex;
 max: width 640px;
-margin: 30px; auto ;
-: center;
+margin:0px;
+
+}
+
+.topo{  
+text: indent 20px; 
+font-style: italic;
+background-color: hotpink;
+
 
 }
