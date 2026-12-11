@@ -10,9 +10,9 @@ header{
     align-items: center;
 }
 header input{
-width: 40%;
-padding: 10;
-border: 1px;
-border-radius: 20px;
+    width: 40%;
+    padding: 10;
+    border: 1px;
+    border-radius: 20px;
 
 }
